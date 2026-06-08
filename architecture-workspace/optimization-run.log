@@ -1,0 +1,1545 @@
+Split: 12 train, 8 test (holdout=0.4)
+
+============================================================
+Iteration 1/5
+Description: Creates or updates ARCHITECTURE.md by analysing the codebase and defining the domain model, component structure, API contracts, and key design decisions. Invoke this skill whenever the user wants to document, capture, map out, describe, record, visualize, or understand how a system is structured — whether they say "design the architecture", "capture the architecture of these APIs", "document how these services connect", "map out the components", "describe the system structure", "what does this codebase look like?", or "I need an ARCHITECTURE.md". Trigger even when the word "architecture" is absent — any request to produce a structured technical overview of an existing or planned system qualifies. Also triggers automatically when another skill detects ARCHITECTURE.md is missing.
+============================================================
+Train: 18/36 correct, precision=100% recall=0% accuracy=50% (39.8s)
+  [FAIL] rate=0/3 expected=True: i inherited this codebase and have no idea how it's structur
+  [FAIL] rate=0/3 expected=True: describe the structure of the auth system — i want to unders
+  [FAIL] rate=0/3 expected=True: create an architecture doc for this project, i need somethin
+  [FAIL] rate=0/3 expected=True: help me capture the architecture of each of the apis in the 
+  [FAIL] rate=0/3 expected=True: i need to document how our payment service connects to strip
+  [PASS] rate=0/3 expected=False: add javadoc comments to all the public methods in the UserSe
+  [PASS] rate=0/3 expected=False: i want to add redis caching to the product listing endpoint 
+  [FAIL] rate=0/3 expected=True: what components would a ride-sharing backend need? trying to
+  [PASS] rate=0/3 expected=False: write a README for this project explaining what it does and 
+  [PASS] rate=0/3 expected=False: write a sequence diagram showing how a user logs in through 
+  [PASS] rate=0/3 expected=False: what's the best way to structure a postgres schema for a mul
+  [PASS] rate=0/3 expected=False: explain the difference between event sourcing and cqrs and w
+Test : 12/24 correct, precision=100% recall=0% accuracy=50% (0.0s)
+  [FAIL] rate=0/3 expected=True: record the current state of the system in an architecture do
+  [FAIL] rate=0/3 expected=True: before we start building i want to understand the domain mod
+  [FAIL] rate=0/3 expected=True: we've got 3 microservices and nobody knows how they talk to 
+  [FAIL] rate=0/3 expected=True: visualize the data flow between the ingestion pipeline and t
+  [PASS] rate=0/3 expected=False: draw a mermaid flowchart of our checkout process steps
+  [PASS] rate=0/3 expected=False: how does the existing UserRepository class work? walk me thr
+  [PASS] rate=0/3 expected=False: review this pull request and check for any issues with how t
+  [PASS] rate=0/3 expected=False: we need a new endpoint: POST /users/:id/preferences — can yo
+
+Improving description...
+Proposed (39.4s): Use this skill for any request that involves understanding, documenting, or designing system structure. The primary output is ARCHITECTURE.md — capturing components, their relationships, API contracts, and key design decisions. Invoke for: "I inherited this codebase and need to understand it", "document how these services connect", "what components does this system need?", "create an architecture doc", "map out the system", or "describe how this is structured". Covers both existing codebases (analysis mode) and planned systems (design mode). Also triggers when a user wants to understand a system before modifying it, or needs a document they can share with their team. Triggers automatically when another skill finds ARCHITECTURE.md is missing.
+
+============================================================
+Iteration 2/5
+Description: Use this skill for any request that involves understanding, documenting, or designing system structure. The primary output is ARCHITECTURE.md — capturing components, their relationships, API contracts, and key design decisions. Invoke for: "I inherited this codebase and need to understand it", "document how these services connect", "what components does this system need?", "create an architecture doc", "map out the system", or "describe how this is structured". Covers both existing codebases (analysis mode) and planned systems (design mode). Also triggers when a user wants to understand a system before modifying it, or needs a document they can share with their team. Triggers automatically when another skill finds ARCHITECTURE.md is missing.
+============================================================
+Train: 18/36 correct, precision=100% recall=0% accuracy=50% (37.0s)
+  [FAIL] rate=0/3 expected=True: create an architecture doc for this project, i need somethin
+  [FAIL] rate=0/3 expected=True: i inherited this codebase and have no idea how it's structur
+  [FAIL] rate=0/3 expected=True: describe the structure of the auth system — i want to unders
+  [FAIL] rate=0/3 expected=True: help me capture the architecture of each of the apis in the 
+  [FAIL] rate=0/3 expected=True: what components would a ride-sharing backend need? trying to
+  [PASS] rate=0/3 expected=False: add javadoc comments to all the public methods in the UserSe
+  [FAIL] rate=0/3 expected=True: i need to document how our payment service connects to strip
+  [PASS] rate=0/3 expected=False: i want to add redis caching to the product listing endpoint 
+  [PASS] rate=0/3 expected=False: write a README for this project explaining what it does and 
+  [PASS] rate=0/3 expected=False: write a sequence diagram showing how a user logs in through 
+  [PASS] rate=0/3 expected=False: what's the best way to structure a postgres schema for a mul
+  [PASS] rate=0/3 expected=False: explain the difference between event sourcing and cqrs and w
+Test : 12/24 correct, precision=100% recall=0% accuracy=50% (0.0s)
+  [FAIL] rate=0/3 expected=True: record the current state of the system in an architecture do
+  [FAIL] rate=0/3 expected=True: before we start building i want to understand the domain mod
+  [FAIL] rate=0/3 expected=True: we've got 3 microservices and nobody knows how they talk to 
+  [FAIL] rate=0/3 expected=True: visualize the data flow between the ingestion pipeline and t
+  [PASS] rate=0/3 expected=False: how does the existing UserRepository class work? walk me thr
+  [PASS] rate=0/3 expected=False: draw a mermaid flowchart of our checkout process steps
+  [PASS] rate=0/3 expected=False: we need a new endpoint: POST /users/:id/preferences — can yo
+  [PASS] rate=0/3 expected=False: review this pull request and check for any issues with how t
+
+Improving description...
+Proposed (50.0s): Invoke this skill to analyze a codebase or requirements and write ARCHITECTURE.md — a structured document covering system components, their relationships, APIs, and key design decisions. Use when the user asks to: map out how a system works, understand a codebase they didn't write, figure out what components a new system needs, document how services or APIs connect, or produce a technical reference for the team. The trigger is intent to understand or document structure — not the word "architecture" itself. Works for both existing codebases (read and document) and greenfield systems (design and document). Also triggers when another skill finds ARCHITECTURE.md is missing.
+
+============================================================
+Iteration 3/5
+Description: Invoke this skill to analyze a codebase or requirements and write ARCHITECTURE.md — a structured document covering system components, their relationships, APIs, and key design decisions. Use when the user asks to: map out how a system works, understand a codebase they didn't write, figure out what components a new system needs, document how services or APIs connect, or produce a technical reference for the team. The trigger is intent to understand or document structure — not the word "architecture" itself. Works for both existing codebases (read and document) and greenfield systems (design and document). Also triggers when another skill finds ARCHITECTURE.md is missing.
+============================================================
+Train: 18/36 correct, precision=100% recall=0% accuracy=50% (43.4s)
+  [FAIL] rate=0/3 expected=True: i inherited this codebase and have no idea how it's structur
+  [FAIL] rate=0/3 expected=True: describe the structure of the auth system — i want to unders
+  [FAIL] rate=0/3 expected=True: create an architecture doc for this project, i need somethin
+  [FAIL] rate=0/3 expected=True: help me capture the architecture of each of the apis in the 
+  [FAIL] rate=0/3 expected=True: i need to document how our payment service connects to strip
+  [PASS] rate=0/3 expected=False: add javadoc comments to all the public methods in the UserSe
+  [FAIL] rate=0/3 expected=True: what components would a ride-sharing backend need? trying to
+  [PASS] rate=0/3 expected=False: i want to add redis caching to the product listing endpoint 
+  [PASS] rate=0/3 expected=False: write a README for this project explaining what it does and 
+  [PASS] rate=0/3 expected=False: write a sequence diagram showing how a user logs in through 
+  [PASS] rate=0/3 expected=False: what's the best way to structure a postgres schema for a mul
+  [PASS] rate=0/3 expected=False: explain the difference between event sourcing and cqrs and w
+Test : 12/24 correct, precision=100% recall=0% accuracy=50% (0.0s)
+  [FAIL] rate=0/3 expected=True: record the current state of the system in an architecture do
+  [FAIL] rate=0/3 expected=True: we've got 3 microservices and nobody knows how they talk to 
+  [FAIL] rate=0/3 expected=True: before we start building i want to understand the domain mod
+  [FAIL] rate=0/3 expected=True: visualize the data flow between the ingestion pipeline and t
+  [PASS] rate=0/3 expected=False: how does the existing UserRepository class work? walk me thr
+  [PASS] rate=0/3 expected=False: draw a mermaid flowchart of our checkout process steps
+  [PASS] rate=0/3 expected=False: we need a new endpoint: POST /users/:id/preferences — can yo
+  [PASS] rate=0/3 expected=False: review this pull request and check for any issues with how t
+
+Improving description...
+Proposed (52.2s): Is the user trying to understand, document, or design a system's structure? Use this skill. It creates or updates ARCHITECTURE.md, capturing components, their relationships, APIs, and key design decisions. Trigger whenever someone wants to map out a codebase they inherited, figure out what parts a new system needs, document how services or APIs connect, or produce a structured technical overview for the team. Works for both existing codebases and greenfield designs. Also triggers automatically when another skill finds ARCHITECTURE.md is missing.
+
+============================================================
+Iteration 4/5
+Description: Is the user trying to understand, document, or design a system's structure? Use this skill. It creates or updates ARCHITECTURE.md, capturing components, their relationships, APIs, and key design decisions. Trigger whenever someone wants to map out a codebase they inherited, figure out what parts a new system needs, document how services or APIs connect, or produce a structured technical overview for the team. Works for both existing codebases and greenfield designs. Also triggers automatically when another skill finds ARCHITECTURE.md is missing.
+============================================================
+Train: 18/36 correct, precision=100% recall=0% accuracy=50% (36.5s)
+  [FAIL] rate=0/3 expected=True: i inherited this codebase and have no idea how it's structur
+  [FAIL] rate=0/3 expected=True: describe the structure of the auth system — i want to unders
+  [FAIL] rate=0/3 expected=True: create an architecture doc for this project, i need somethin
+  [FAIL] rate=0/3 expected=True: help me capture the architecture of each of the apis in the 
+  [FAIL] rate=0/3 expected=True: what components would a ride-sharing backend need? trying to
+  [FAIL] rate=0/3 expected=True: i need to document how our payment service connects to strip
+  [PASS] rate=0/3 expected=False: add javadoc comments to all the public methods in the UserSe
+  [PASS] rate=0/3 expected=False: i want to add redis caching to the product listing endpoint 
+  [PASS] rate=0/3 expected=False: write a sequence diagram showing how a user logs in through 
+  [PASS] rate=0/3 expected=False: write a README for this project explaining what it does and 
+  [PASS] rate=0/3 expected=False: what's the best way to structure a postgres schema for a mul
+  [PASS] rate=0/3 expected=False: explain the difference between event sourcing and cqrs and w
+Test : 12/24 correct, precision=100% recall=0% accuracy=50% (0.0s)
+  [FAIL] rate=0/3 expected=True: record the current state of the system in an architecture do
+  [FAIL] rate=0/3 expected=True: before we start building i want to understand the domain mod
+  [FAIL] rate=0/3 expected=True: we've got 3 microservices and nobody knows how they talk to 
+  [FAIL] rate=0/3 expected=True: visualize the data flow between the ingestion pipeline and t
+  [PASS] rate=0/3 expected=False: how does the existing UserRepository class work? walk me thr
+  [PASS] rate=0/3 expected=False: draw a mermaid flowchart of our checkout process steps
+  [PASS] rate=0/3 expected=False: we need a new endpoint: POST /users/:id/preferences — can yo
+  [PASS] rate=0/3 expected=False: review this pull request and check for any issues with how t
+
+Improving description...
+Proposed (60.2s): Use this skill when the user needs a comprehensive system overview document — ARCHITECTURE.md. It goes beyond diagrams or READMEs: it captures components, their relationships, API contracts, and key design decisions for a whole system or codebase. Trigger on requests like "produce an ARCHITECTURE.md", "document how these services connect", "describe how this codebase is structured", "map out the components", "what parts would a X system need", or any request to create a technical reference showing how a system fits together. Covers both existing codebases and greenfield designs. Also triggers when another skill finds ARCHITECTURE.md is missing.
+
+============================================================
+Iteration 5/5
+Description: Use this skill when the user needs a comprehensive system overview document — ARCHITECTURE.md. It goes beyond diagrams or READMEs: it captures components, their relationships, API contracts, and key design decisions for a whole system or codebase. Trigger on requests like "produce an ARCHITECTURE.md", "document how these services connect", "describe how this codebase is structured", "map out the components", "what parts would a X system need", or any request to create a technical reference showing how a system fits together. Covers both existing codebases and greenfield designs. Also triggers when another skill finds ARCHITECTURE.md is missing.
+============================================================
+Train: 18/36 correct, precision=100% recall=0% accuracy=50% (35.3s)
+  [FAIL] rate=0/3 expected=True: describe the structure of the auth system — i want to unders
+  [FAIL] rate=0/3 expected=True: i inherited this codebase and have no idea how it's structur
+  [FAIL] rate=0/3 expected=True: create an architecture doc for this project, i need somethin
+  [FAIL] rate=0/3 expected=True: help me capture the architecture of each of the apis in the 
+  [FAIL] rate=0/3 expected=True: i need to document how our payment service connects to strip
+  [PASS] rate=0/3 expected=False: add javadoc comments to all the public methods in the UserSe
+  [PASS] rate=0/3 expected=False: i want to add redis caching to the product listing endpoint 
+  [PASS] rate=0/3 expected=False: write a sequence diagram showing how a user logs in through 
+  [FAIL] rate=0/3 expected=True: what components would a ride-sharing backend need? trying to
+  [PASS] rate=0/3 expected=False: write a README for this project explaining what it does and 
+  [PASS] rate=0/3 expected=False: what's the best way to structure a postgres schema for a mul
+  [PASS] rate=0/3 expected=False: explain the difference between event sourcing and cqrs and w
+Test : 12/24 correct, precision=100% recall=0% accuracy=50% (0.0s)
+  [FAIL] rate=0/3 expected=True: record the current state of the system in an architecture do
+  [FAIL] rate=0/3 expected=True: before we start building i want to understand the domain mod
+  [FAIL] rate=0/3 expected=True: we've got 3 microservices and nobody knows how they talk to 
+  [FAIL] rate=0/3 expected=True: visualize the data flow between the ingestion pipeline and t
+  [PASS] rate=0/3 expected=False: how does the existing UserRepository class work? walk me thr
+  [PASS] rate=0/3 expected=False: draw a mermaid flowchart of our checkout process steps
+  [PASS] rate=0/3 expected=False: we need a new endpoint: POST /users/:id/preferences — can yo
+  [PASS] rate=0/3 expected=False: review this pull request and check for any issues with how t
+
+Max iterations reached (5).
+
+Exit reason: max_iterations (5)
+Best score: 4/8 (iteration 1)
+
+Report: /var/folders/n5/d3p2kxd15gj6tdyrr_4z_8d00000gn/T/skill_description_report_architecture_20260515_224727.html
+{
+  "exit_reason": "max_iterations (5)",
+  "original_description": "Creates or updates ARCHITECTURE.md by analysing the codebase and defining the domain model, component structure, API contracts, and key design decisions. Invoke this skill whenever the user wants to document, capture, map out, describe, record, visualize, or understand how a system is structured \u2014 whether they say \"design the architecture\", \"capture the architecture of these APIs\", \"document how these services connect\", \"map out the components\", \"describe the system structure\", \"what does this codebase look like?\", or \"I need an ARCHITECTURE.md\". Trigger even when the word \"architecture\" is absent \u2014 any request to produce a structured technical overview of an existing or planned system qualifies. Also triggers automatically when another skill detects ARCHITECTURE.md is missing.",
+  "best_description": "Creates or updates ARCHITECTURE.md by analysing the codebase and defining the domain model, component structure, API contracts, and key design decisions. Invoke this skill whenever the user wants to document, capture, map out, describe, record, visualize, or understand how a system is structured \u2014 whether they say \"design the architecture\", \"capture the architecture of these APIs\", \"document how these services connect\", \"map out the components\", \"describe the system structure\", \"what does this codebase look like?\", or \"I need an ARCHITECTURE.md\". Trigger even when the word \"architecture\" is absent \u2014 any request to produce a structured technical overview of an existing or planned system qualifies. Also triggers automatically when another skill detects ARCHITECTURE.md is missing.",
+  "best_score": "4/8",
+  "best_train_score": "6/12",
+  "best_test_score": "4/8",
+  "final_description": "Use this skill when the user needs a comprehensive system overview document \u2014 ARCHITECTURE.md. It goes beyond diagrams or READMEs: it captures components, their relationships, API contracts, and key design decisions for a whole system or codebase. Trigger on requests like \"produce an ARCHITECTURE.md\", \"document how these services connect\", \"describe how this codebase is structured\", \"map out the components\", \"what parts would a X system need\", or any request to create a technical reference showing how a system fits together. Covers both existing codebases and greenfield designs. Also triggers when another skill finds ARCHITECTURE.md is missing.",
+  "iterations_run": 5,
+  "holdout": 0.4,
+  "train_size": 12,
+  "test_size": 8,
+  "history": [
+    {
+      "iteration": 1,
+      "description": "Creates or updates ARCHITECTURE.md by analysing the codebase and defining the domain model, component structure, API contracts, and key design decisions. Invoke this skill whenever the user wants to document, capture, map out, describe, record, visualize, or understand how a system is structured \u2014 whether they say \"design the architecture\", \"capture the architecture of these APIs\", \"document how these services connect\", \"map out the components\", \"describe the system structure\", \"what does this codebase look like?\", or \"I need an ARCHITECTURE.md\". Trigger even when the word \"architecture\" is absent \u2014 any request to produce a structured technical overview of an existing or planned system qualifies. Also triggers automatically when another skill detects ARCHITECTURE.md is missing.",
+      "train_passed": 6,
+      "train_failed": 6,
+      "train_total": 12,
+      "train_results": [
+        {
+          "query": "i inherited this codebase and have no idea how it's structured. can you produce an ARCHITECTURE.md so future devs aren't as lost as i was?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "describe the structure of the auth system \u2014 i want to understand how it fits together before touching it",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "create an architecture doc for this project, i need something i can show the team",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "help me capture the architecture of each of the apis in the external folders",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "i need to document how our payment service connects to stripe and the order db \u2014 can you map that out for me?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "add javadoc comments to all the public methods in the UserService class",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "i want to add redis caching to the product listing endpoint \u2014 how should i approach that?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "what components would a ride-sharing backend need? trying to figure out how to structure this thing",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "write a README for this project explaining what it does and how to run it locally",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "write a sequence diagram showing how a user logs in through our oauth flow",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "what's the best way to structure a postgres schema for a multi-tenant saas app?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "explain the difference between event sourcing and cqrs and when i'd use each one",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ],
+      "test_passed": 4,
+      "test_failed": 4,
+      "test_total": 8,
+      "test_results": [
+        {
+          "query": "record the current state of the system in an architecture document, including the event bus and the worker queue",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "before we start building i want to understand the domain model \u2014 what are the main entities here?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "we've got 3 microservices and nobody knows how they talk to each other anymore. can you write up what we have?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "visualize the data flow between the ingestion pipeline and the reporting service",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "draw a mermaid flowchart of our checkout process steps",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "how does the existing UserRepository class work? walk me through what it does",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "review this pull request and check for any issues with how the cart service handles concurrent updates",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "we need a new endpoint: POST /users/:id/preferences \u2014 can you design the request/response shape?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ],
+      "passed": 6,
+      "failed": 6,
+      "total": 12,
+      "results": [
+        {
+          "query": "i inherited this codebase and have no idea how it's structured. can you produce an ARCHITECTURE.md so future devs aren't as lost as i was?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "describe the structure of the auth system \u2014 i want to understand how it fits together before touching it",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "create an architecture doc for this project, i need something i can show the team",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "help me capture the architecture of each of the apis in the external folders",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "i need to document how our payment service connects to stripe and the order db \u2014 can you map that out for me?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "add javadoc comments to all the public methods in the UserService class",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "i want to add redis caching to the product listing endpoint \u2014 how should i approach that?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "what components would a ride-sharing backend need? trying to figure out how to structure this thing",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "write a README for this project explaining what it does and how to run it locally",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "write a sequence diagram showing how a user logs in through our oauth flow",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "what's the best way to structure a postgres schema for a multi-tenant saas app?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "explain the difference between event sourcing and cqrs and when i'd use each one",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "iteration": 2,
+      "description": "Use this skill for any request that involves understanding, documenting, or designing system structure. The primary output is ARCHITECTURE.md \u2014 capturing components, their relationships, API contracts, and key design decisions. Invoke for: \"I inherited this codebase and need to understand it\", \"document how these services connect\", \"what components does this system need?\", \"create an architecture doc\", \"map out the system\", or \"describe how this is structured\". Covers both existing codebases (analysis mode) and planned systems (design mode). Also triggers when a user wants to understand a system before modifying it, or needs a document they can share with their team. Triggers automatically when another skill finds ARCHITECTURE.md is missing.",
+      "train_passed": 6,
+      "train_failed": 6,
+      "train_total": 12,
+      "train_results": [
+        {
+          "query": "create an architecture doc for this project, i need something i can show the team",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "i inherited this codebase and have no idea how it's structured. can you produce an ARCHITECTURE.md so future devs aren't as lost as i was?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "describe the structure of the auth system \u2014 i want to understand how it fits together before touching it",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "help me capture the architecture of each of the apis in the external folders",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "what components would a ride-sharing backend need? trying to figure out how to structure this thing",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "add javadoc comments to all the public methods in the UserService class",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "i need to document how our payment service connects to stripe and the order db \u2014 can you map that out for me?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "i want to add redis caching to the product listing endpoint \u2014 how should i approach that?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "write a README for this project explaining what it does and how to run it locally",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "write a sequence diagram showing how a user logs in through our oauth flow",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "what's the best way to structure a postgres schema for a multi-tenant saas app?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "explain the difference between event sourcing and cqrs and when i'd use each one",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ],
+      "test_passed": 4,
+      "test_failed": 4,
+      "test_total": 8,
+      "test_results": [
+        {
+          "query": "record the current state of the system in an architecture document, including the event bus and the worker queue",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "before we start building i want to understand the domain model \u2014 what are the main entities here?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "we've got 3 microservices and nobody knows how they talk to each other anymore. can you write up what we have?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "visualize the data flow between the ingestion pipeline and the reporting service",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "how does the existing UserRepository class work? walk me through what it does",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "draw a mermaid flowchart of our checkout process steps",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "we need a new endpoint: POST /users/:id/preferences \u2014 can you design the request/response shape?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "review this pull request and check for any issues with how the cart service handles concurrent updates",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ],
+      "passed": 6,
+      "failed": 6,
+      "total": 12,
+      "results": [
+        {
+          "query": "create an architecture doc for this project, i need something i can show the team",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "i inherited this codebase and have no idea how it's structured. can you produce an ARCHITECTURE.md so future devs aren't as lost as i was?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "describe the structure of the auth system \u2014 i want to understand how it fits together before touching it",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "help me capture the architecture of each of the apis in the external folders",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "what components would a ride-sharing backend need? trying to figure out how to structure this thing",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "add javadoc comments to all the public methods in the UserService class",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "i need to document how our payment service connects to stripe and the order db \u2014 can you map that out for me?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "i want to add redis caching to the product listing endpoint \u2014 how should i approach that?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "write a README for this project explaining what it does and how to run it locally",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "write a sequence diagram showing how a user logs in through our oauth flow",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "what's the best way to structure a postgres schema for a multi-tenant saas app?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "explain the difference between event sourcing and cqrs and when i'd use each one",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "iteration": 3,
+      "description": "Invoke this skill to analyze a codebase or requirements and write ARCHITECTURE.md \u2014 a structured document covering system components, their relationships, APIs, and key design decisions. Use when the user asks to: map out how a system works, understand a codebase they didn't write, figure out what components a new system needs, document how services or APIs connect, or produce a technical reference for the team. The trigger is intent to understand or document structure \u2014 not the word \"architecture\" itself. Works for both existing codebases (read and document) and greenfield systems (design and document). Also triggers when another skill finds ARCHITECTURE.md is missing.",
+      "train_passed": 6,
+      "train_failed": 6,
+      "train_total": 12,
+      "train_results": [
+        {
+          "query": "i inherited this codebase and have no idea how it's structured. can you produce an ARCHITECTURE.md so future devs aren't as lost as i was?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "describe the structure of the auth system \u2014 i want to understand how it fits together before touching it",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "create an architecture doc for this project, i need something i can show the team",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "help me capture the architecture of each of the apis in the external folders",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "i need to document how our payment service connects to stripe and the order db \u2014 can you map that out for me?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "add javadoc comments to all the public methods in the UserService class",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "what components would a ride-sharing backend need? trying to figure out how to structure this thing",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "i want to add redis caching to the product listing endpoint \u2014 how should i approach that?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "write a README for this project explaining what it does and how to run it locally",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "write a sequence diagram showing how a user logs in through our oauth flow",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "what's the best way to structure a postgres schema for a multi-tenant saas app?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "explain the difference between event sourcing and cqrs and when i'd use each one",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ],
+      "test_passed": 4,
+      "test_failed": 4,
+      "test_total": 8,
+      "test_results": [
+        {
+          "query": "record the current state of the system in an architecture document, including the event bus and the worker queue",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "we've got 3 microservices and nobody knows how they talk to each other anymore. can you write up what we have?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "before we start building i want to understand the domain model \u2014 what are the main entities here?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "visualize the data flow between the ingestion pipeline and the reporting service",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "how does the existing UserRepository class work? walk me through what it does",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "draw a mermaid flowchart of our checkout process steps",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "we need a new endpoint: POST /users/:id/preferences \u2014 can you design the request/response shape?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "review this pull request and check for any issues with how the cart service handles concurrent updates",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ],
+      "passed": 6,
+      "failed": 6,
+      "total": 12,
+      "results": [
+        {
+          "query": "i inherited this codebase and have no idea how it's structured. can you produce an ARCHITECTURE.md so future devs aren't as lost as i was?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "describe the structure of the auth system \u2014 i want to understand how it fits together before touching it",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "create an architecture doc for this project, i need something i can show the team",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "help me capture the architecture of each of the apis in the external folders",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "i need to document how our payment service connects to stripe and the order db \u2014 can you map that out for me?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "add javadoc comments to all the public methods in the UserService class",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "what components would a ride-sharing backend need? trying to figure out how to structure this thing",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "i want to add redis caching to the product listing endpoint \u2014 how should i approach that?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "write a README for this project explaining what it does and how to run it locally",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "write a sequence diagram showing how a user logs in through our oauth flow",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "what's the best way to structure a postgres schema for a multi-tenant saas app?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "explain the difference between event sourcing and cqrs and when i'd use each one",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "iteration": 4,
+      "description": "Is the user trying to understand, document, or design a system's structure? Use this skill. It creates or updates ARCHITECTURE.md, capturing components, their relationships, APIs, and key design decisions. Trigger whenever someone wants to map out a codebase they inherited, figure out what parts a new system needs, document how services or APIs connect, or produce a structured technical overview for the team. Works for both existing codebases and greenfield designs. Also triggers automatically when another skill finds ARCHITECTURE.md is missing.",
+      "train_passed": 6,
+      "train_failed": 6,
+      "train_total": 12,
+      "train_results": [
+        {
+          "query": "i inherited this codebase and have no idea how it's structured. can you produce an ARCHITECTURE.md so future devs aren't as lost as i was?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "describe the structure of the auth system \u2014 i want to understand how it fits together before touching it",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "create an architecture doc for this project, i need something i can show the team",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "help me capture the architecture of each of the apis in the external folders",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "what components would a ride-sharing backend need? trying to figure out how to structure this thing",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "i need to document how our payment service connects to stripe and the order db \u2014 can you map that out for me?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "add javadoc comments to all the public methods in the UserService class",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "i want to add redis caching to the product listing endpoint \u2014 how should i approach that?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "write a sequence diagram showing how a user logs in through our oauth flow",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "write a README for this project explaining what it does and how to run it locally",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "what's the best way to structure a postgres schema for a multi-tenant saas app?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "explain the difference between event sourcing and cqrs and when i'd use each one",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ],
+      "test_passed": 4,
+      "test_failed": 4,
+      "test_total": 8,
+      "test_results": [
+        {
+          "query": "record the current state of the system in an architecture document, including the event bus and the worker queue",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "before we start building i want to understand the domain model \u2014 what are the main entities here?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "we've got 3 microservices and nobody knows how they talk to each other anymore. can you write up what we have?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "visualize the data flow between the ingestion pipeline and the reporting service",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "how does the existing UserRepository class work? walk me through what it does",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "draw a mermaid flowchart of our checkout process steps",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "we need a new endpoint: POST /users/:id/preferences \u2014 can you design the request/response shape?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "review this pull request and check for any issues with how the cart service handles concurrent updates",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ],
+      "passed": 6,
+      "failed": 6,
+      "total": 12,
+      "results": [
+        {
+          "query": "i inherited this codebase and have no idea how it's structured. can you produce an ARCHITECTURE.md so future devs aren't as lost as i was?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "describe the structure of the auth system \u2014 i want to understand how it fits together before touching it",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "create an architecture doc for this project, i need something i can show the team",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "help me capture the architecture of each of the apis in the external folders",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "what components would a ride-sharing backend need? trying to figure out how to structure this thing",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "i need to document how our payment service connects to stripe and the order db \u2014 can you map that out for me?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "add javadoc comments to all the public methods in the UserService class",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "i want to add redis caching to the product listing endpoint \u2014 how should i approach that?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "write a sequence diagram showing how a user logs in through our oauth flow",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "write a README for this project explaining what it does and how to run it locally",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "what's the best way to structure a postgres schema for a multi-tenant saas app?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "explain the difference between event sourcing and cqrs and when i'd use each one",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "iteration": 5,
+      "description": "Use this skill when the user needs a comprehensive system overview document \u2014 ARCHITECTURE.md. It goes beyond diagrams or READMEs: it captures components, their relationships, API contracts, and key design decisions for a whole system or codebase. Trigger on requests like \"produce an ARCHITECTURE.md\", \"document how these services connect\", \"describe how this codebase is structured\", \"map out the components\", \"what parts would a X system need\", or any request to create a technical reference showing how a system fits together. Covers both existing codebases and greenfield designs. Also triggers when another skill finds ARCHITECTURE.md is missing.",
+      "train_passed": 6,
+      "train_failed": 6,
+      "train_total": 12,
+      "train_results": [
+        {
+          "query": "describe the structure of the auth system \u2014 i want to understand how it fits together before touching it",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "i inherited this codebase and have no idea how it's structured. can you produce an ARCHITECTURE.md so future devs aren't as lost as i was?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "create an architecture doc for this project, i need something i can show the team",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "help me capture the architecture of each of the apis in the external folders",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "i need to document how our payment service connects to stripe and the order db \u2014 can you map that out for me?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "add javadoc comments to all the public methods in the UserService class",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "i want to add redis caching to the product listing endpoint \u2014 how should i approach that?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "write a sequence diagram showing how a user logs in through our oauth flow",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "what components would a ride-sharing backend need? trying to figure out how to structure this thing",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "write a README for this project explaining what it does and how to run it locally",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "what's the best way to structure a postgres schema for a multi-tenant saas app?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "explain the difference between event sourcing and cqrs and when i'd use each one",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ],
+      "test_passed": 4,
+      "test_failed": 4,
+      "test_total": 8,
+      "test_results": [
+        {
+          "query": "record the current state of the system in an architecture document, including the event bus and the worker queue",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "before we start building i want to understand the domain model \u2014 what are the main entities here?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "we've got 3 microservices and nobody knows how they talk to each other anymore. can you write up what we have?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "visualize the data flow between the ingestion pipeline and the reporting service",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "how does the existing UserRepository class work? walk me through what it does",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "draw a mermaid flowchart of our checkout process steps",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "we need a new endpoint: POST /users/:id/preferences \u2014 can you design the request/response shape?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "review this pull request and check for any issues with how the cart service handles concurrent updates",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ],
+      "passed": 6,
+      "failed": 6,
+      "total": 12,
+      "results": [
+        {
+          "query": "describe the structure of the auth system \u2014 i want to understand how it fits together before touching it",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "i inherited this codebase and have no idea how it's structured. can you produce an ARCHITECTURE.md so future devs aren't as lost as i was?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "create an architecture doc for this project, i need something i can show the team",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "help me capture the architecture of each of the apis in the external folders",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "i need to document how our payment service connects to stripe and the order db \u2014 can you map that out for me?",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "add javadoc comments to all the public methods in the UserService class",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "i want to add redis caching to the product listing endpoint \u2014 how should i approach that?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "write a sequence diagram showing how a user logs in through our oauth flow",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "what components would a ride-sharing backend need? trying to figure out how to structure this thing",
+          "should_trigger": true,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": false
+        },
+        {
+          "query": "write a README for this project explaining what it does and how to run it locally",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "what's the best way to structure a postgres schema for a multi-tenant saas app?",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        },
+        {
+          "query": "explain the difference between event sourcing and cqrs and when i'd use each one",
+          "should_trigger": false,
+          "trigger_rate": 0.0,
+          "triggers": 0,
+          "runs": 3,
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

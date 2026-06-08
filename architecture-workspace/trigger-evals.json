@@ -1,0 +1,82 @@
+[
+  {
+    "query": "help me capture the architecture of each of the apis in the external folders",
+    "should_trigger": true
+  },
+  {
+    "query": "i need to document how our payment service connects to stripe and the order db — can you map that out for me?",
+    "should_trigger": true
+  },
+  {
+    "query": "we've got 3 microservices and nobody knows how they talk to each other anymore. can you write up what we have?",
+    "should_trigger": true
+  },
+  {
+    "query": "before we start building i want to understand the domain model — what are the main entities here?",
+    "should_trigger": true
+  },
+  {
+    "query": "create an architecture doc for this project, i need something i can show the team",
+    "should_trigger": true
+  },
+  {
+    "query": "what components would a ride-sharing backend need? trying to figure out how to structure this thing",
+    "should_trigger": true
+  },
+  {
+    "query": "describe the structure of the auth system — i want to understand how it fits together before touching it",
+    "should_trigger": true
+  },
+  {
+    "query": "record the current state of the system in an architecture document, including the event bus and the worker queue",
+    "should_trigger": true
+  },
+  {
+    "query": "visualize the data flow between the ingestion pipeline and the reporting service",
+    "should_trigger": true
+  },
+  {
+    "query": "i inherited this codebase and have no idea how it's structured. can you produce an ARCHITECTURE.md so future devs aren't as lost as i was?",
+    "should_trigger": true
+  },
+  {
+    "query": "write a sequence diagram showing how a user logs in through our oauth flow",
+    "should_trigger": false
+  },
+  {
+    "query": "add javadoc comments to all the public methods in the UserService class",
+    "should_trigger": false
+  },
+  {
+    "query": "we need a new endpoint: POST /users/:id/preferences — can you design the request/response shape?",
+    "should_trigger": false
+  },
+  {
+    "query": "draw a mermaid flowchart of our checkout process steps",
+    "should_trigger": false
+  },
+  {
+    "query": "review this pull request and check for any issues with how the cart service handles concurrent updates",
+    "should_trigger": false
+  },
+  {
+    "query": "how does the existing UserRepository class work? walk me through what it does",
+    "should_trigger": false
+  },
+  {
+    "query": "write a README for this project explaining what it does and how to run it locally",
+    "should_trigger": false
+  },
+  {
+    "query": "what's the best way to structure a postgres schema for a multi-tenant saas app?",
+    "should_trigger": false
+  },
+  {
+    "query": "i want to add redis caching to the product listing endpoint — how should i approach that?",
+    "should_trigger": false
+  },
+  {
+    "query": "explain the difference between event sourcing and cqrs and when i'd use each one",
+    "should_trigger": false
+  }
+]
